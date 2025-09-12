@@ -64,7 +64,6 @@ Register your component file by adding it to the `clients` array in the `index.j
 
 Here is an example:
 ```json
-...
 "clients": [
   "nredisstack",
   "go_redis",
@@ -76,7 +75,6 @@ Here is an example:
   "lettuce_reactive",
   "redis_vl"
 ]
-...
 ```
 
 Code examples are pulled from the GitHub repo for each supported language at docs site build time.
