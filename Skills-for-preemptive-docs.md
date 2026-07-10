@@ -1,0 +1,4 @@
+It's sometimes useful to add docs for unfinished product features and then check/fix those docs as the features develop or at release before you publish them. We've got a couple of agent skills in the repo to support this:
+
+- `/park`: this creates a new PR for the unpublished docs along with notes about known or predicted change points that should be checked specifically.
+- `/pickup`: this revisits a previously parked PR and checks for whatever updates might be necessary (eg, by checking the development PR for changes). The target PR is passed as a parameter (eg, `/pickup DOC-XXXX`) but if you run this skill without parameters, it scans for any previously-parked PRs that might be candidates for updates.
